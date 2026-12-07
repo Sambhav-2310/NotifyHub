@@ -1,0 +1,24 @@
+# IntelliJ IDEA and WebStorm
+.idea/
+*.iml
+
+# Spring Boot
+target/
+*.class
+*.log
+
+# React
+node_modules/
+dist/
+coverage/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+application-local.yml
+
+# Operating system
+.DS_Store
+Thumbs.db
