@@ -8,7 +8,15 @@ import java.time.LocalDateTime;
 import java.time.ZoneOffset;
 
 @Entity
-@Table(name = "notification_templates")
+@Table(
+        name = "notification_templates",
+        uniqueConstraints = {
+                @UniqueConstraint(
+                        name = "uk_application_template_name",
+                        columnNames = {"application_id", "name"}
+                )
+        }
+)
 @Getter
 @Setter
 @NoArgsConstructor

@@ -17,4 +17,7 @@ public interface NotificationTemplateRepository
 
     boolean existsByApplication_IdAndName(
             Long applicationId, String name);
+
+    boolean existsByApplication_IdAndNameAndIdNot(
+            Long applicationId, String name, Long id);
 }

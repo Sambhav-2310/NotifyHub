@@ -27,4 +27,6 @@ public interface NotificationRepository
     long countByApplication_IdAndStatus(
             Long applicationId,
             NotificationStatus status);
+
+    boolean existsByTemplate_Id(Long templateId);
 }
